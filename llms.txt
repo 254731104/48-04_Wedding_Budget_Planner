@@ -1,0 +1,24 @@
+# Wedding Budget Planner
+
+> Free wedding budget calculator and tracker with category benchmarks, city cost comparisons and guest-count based estimates.
+
+Base URL: https://wedding-budget-planner.pages.dev/
+
+## About
+
+Free wedding budget calculator and tracker with category benchmarks, city cost comparisons and guest-count based estimates. All calculations run in the browser and no user data is transmitted.
+
+## Key resources
+
+- [Home](https://wedding-budget-planner.pages.dev/): the interactive tool and overview
+- [About](https://wedding-budget-planner.pages.dev/about.html): who builds this tool and how it is made
+- [FAQ](https://wedding-budget-planner.pages.dev/faq.html): frequently asked questions
+- [Privacy](https://wedding-budget-planner.pages.dev/privacy.html): data handling policy
+
+## Questions this site answers
+
+- How much should I budget for a wedding?
+- What is the biggest wedding expense?
+- How far in advance should I plan a wedding budget?
+
+Last reviewed: 2026-12-17

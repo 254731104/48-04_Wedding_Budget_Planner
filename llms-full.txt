@@ -1,0 +1,22 @@
+# Wedding Budget Planner — full text index
+
+Base URL: https://wedding-budget-planner.pages.dev/
+
+Free wedding budget calculator and tracker with category benchmarks, city cost comparisons and guest-count based estimates.
+
+## Tool
+
+The interactive tool is served at https://wedding-budget-planner.pages.dev/. It runs client-side and requires no signup.
+
+## Methodology
+
+All figures are derived from published formulas or clearly labelled illustrative examples. Content is reviewed by the wedding-budget-planner editorial desk; last reviewed 2026-12-17.
+
+## Pages
+
+- https://wedding-budget-planner.pages.dev/
+- https://wedding-budget-planner.pages.dev/about.html
+- https://wedding-budget-planner.pages.dev/faq.html
+- https://wedding-budget-planner.pages.dev/privacy.html
+- https://wedding-budget-planner.pages.dev/terms.html
+- https://wedding-budget-planner.pages.dev/contact.html
